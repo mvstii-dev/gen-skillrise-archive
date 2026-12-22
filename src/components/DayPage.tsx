@@ -49,7 +49,7 @@ export const DayPage: React.FC<DayPageProps> = ({
   return (
     <main className="bg-[#F6F7F9]">
       {/* 1. Clean Photographic Day Header */}
-      <section className="relative bg-[#0C1A32] text-white overflow-hidden">
+      <section className="relative bg-[#071936] text-white overflow-hidden">
         <div className="absolute inset-0">
           <ArchiveImage
             src={dayDef.coverPhoto.src}
@@ -59,7 +59,7 @@ export const DayPage: React.FC<DayPageProps> = ({
           />
           <div
             aria-hidden="true"
-            className="absolute inset-0 bg-gradient-to-t from-[#0C1A32]/95 via-[#132645]/80 to-[#0C1A32]/65"
+            className="absolute inset-0 bg-gradient-to-t from-[#071936]/95 via-[#0B2246]/80 to-[#071936]/65"
           />
         </div>
 
@@ -72,7 +72,7 @@ export const DayPage: React.FC<DayPageProps> = ({
             <span>Back to {stateArchive.name}</span>
           </button>
 
-          <p className="text-xs font-mono text-[#FF8F4C]">
+          <p className="text-xs font-mono text-[#F2C200]">
             {stateArchive.name} · {dayDef.statusLabel}
           </p>
           <h1 className="font-serif text-3xl sm:text-5xl font-medium mt-1.5 leading-[1.1] [text-wrap:balance]">
@@ -93,7 +93,7 @@ export const DayPage: React.FC<DayPageProps> = ({
                     onClick={() => onSwitchDay(d.day)}
                     className={`px-3 py-1.5 text-xs font-medium transition-colors cursor-pointer whitespace-nowrap ${
                       active
-                        ? 'bg-[#F26513] text-white'
+                        ? 'bg-[#00843D] text-white'
                         : 'bg-white/10 text-white/85 hover:bg-white/20'
                     }`}
                   >
@@ -111,8 +111,8 @@ export const DayPage: React.FC<DayPageProps> = ({
       <section className="max-w-[1200px] mx-auto px-4 sm:px-8 py-9 sm:py-12 border-b border-[#D9DFE7]">
         <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-3 pb-4 border-b border-[#D9DFE7] mb-6">
           <div>
-            <span className="block w-10 h-0.5 bg-[#F26513] mb-2.5" aria-hidden="true" />
-            <h2 className="font-serif text-2xl sm:text-3xl font-medium text-[#132645]">
+            <span className="block w-10 h-0.5 bg-[#00843D] mb-2.5" aria-hidden="true" />
+            <h2 className="font-serif text-2xl sm:text-3xl font-medium text-[#0B2246]">
               Shared Regional Programme Photographs
             </h2>
             <p className="text-xs sm:text-sm text-[#596578] mt-1">
@@ -128,7 +128,7 @@ export const DayPage: React.FC<DayPageProps> = ({
             <button
               type="button"
               onClick={() => setShowAllRegional((v) => !v)}
-              className="text-xs font-medium text-[#F26513] hover:text-[#132645] transition-colors cursor-pointer whitespace-nowrap"
+              className="text-xs font-medium text-[#00843D] hover:text-[#0B2246] transition-colors cursor-pointer whitespace-nowrap"
             >
               {showAllRegional
                 ? `Show Day ${dayDef.day} only`
@@ -159,8 +159,8 @@ export const DayPage: React.FC<DayPageProps> = ({
       <section className="max-w-[1200px] mx-auto px-4 sm:px-8 py-9 sm:py-12 border-b border-[#D9DFE7]">
         <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-2 pb-4 border-b border-[#D9DFE7] mb-6">
           <div>
-            <span className="block w-10 h-0.5 bg-[#F26513] mb-2.5" aria-hidden="true" />
-            <h2 className="font-serif text-2xl sm:text-3xl font-medium text-[#132645]">
+            <span className="block w-10 h-0.5 bg-[#00843D] mb-2.5" aria-hidden="true" />
+            <h2 className="font-serif text-2xl sm:text-3xl font-medium text-[#0B2246]">
               Video
             </h2>
           </div>
@@ -170,17 +170,17 @@ export const DayPage: React.FC<DayPageProps> = ({
         </div>
 
         {dayVideo ? (
-          <article className="max-w-4xl bg-white border border-[#D9DFE7] hover:border-[#132645] transition-colors overflow-hidden flex flex-col">
-            <div className="bg-[#132645] text-white px-4 py-3 sm:px-5 flex flex-wrap items-center justify-between gap-x-4 gap-y-1">
+          <article className="max-w-4xl bg-white border border-[#D9DFE7] hover:border-[#0B2246] transition-colors overflow-hidden flex flex-col">
+            <div className="bg-[#0B2246] text-white px-4 py-3 sm:px-5 flex flex-wrap items-center justify-between gap-x-4 gap-y-1">
               <p className="font-serif text-base sm:text-lg font-medium leading-snug">
                 {dayVideo.title}
               </p>
-              <p className="text-xs font-mono text-[#FF8F4C] tabular-nums">
+              <p className="text-xs font-mono text-[#F2C200] tabular-nums">
                 {dayVideo.dateLabel}
               </p>
             </div>
 
-            <div className="relative aspect-[16/9] w-full overflow-hidden bg-[#0C1A32]">
+            <div className="relative aspect-[16/9] w-full overflow-hidden bg-[#071936]">
               {playingVideoId === dayVideo.id ? (
                 <iframe
                   src={dayVideo.embedUrl}
@@ -195,7 +195,7 @@ export const DayPage: React.FC<DayPageProps> = ({
                 <button
                   type="button"
                   onClick={() => setPlayingVideoId(dayVideo.id)}
-                  className="group relative block w-full h-full cursor-pointer text-left focus-visible:outline-2 focus-visible:outline-[#F26513]"
+                  className="group relative block w-full h-full cursor-pointer text-left focus-visible:outline-2 focus-visible:outline-[#00843D]"
                   aria-label={`Play video: ${dayVideo.title}`}
                 >
                   <ArchiveImage
@@ -206,10 +206,10 @@ export const DayPage: React.FC<DayPageProps> = ({
                   />
                   <div
                     aria-hidden="true"
-                    className="absolute inset-0 bg-gradient-to-t from-[#0C1A32]/85 via-[#0C1A32]/25 to-transparent"
+                    className="absolute inset-0 bg-gradient-to-t from-[#071936]/85 via-[#071936]/25 to-transparent"
                   />
                   <span className="absolute inset-0 flex items-center justify-center">
-                    <span className="w-14 h-14 sm:w-16 sm:h-16 rounded-full bg-[#F26513] text-white flex items-center justify-center shadow-lg transition-transform duration-200 group-hover:scale-110">
+                    <span className="w-14 h-14 sm:w-16 sm:h-16 rounded-full bg-[#00843D] text-white flex items-center justify-center shadow-lg transition-transform duration-200 group-hover:scale-110">
                       <Play className="w-6 h-6 sm:w-7 sm:h-7 ml-0.5" fill="currentColor" />
                     </span>
                   </span>
@@ -231,7 +231,7 @@ export const DayPage: React.FC<DayPageProps> = ({
                     dateLabel: dayVideo.dateLabel,
                   })
                 }
-                className="inline-flex items-center gap-1.5 min-h-[36px] text-xs font-medium text-[#132645] hover:text-[#F26513] transition-colors cursor-pointer whitespace-nowrap"
+                className="inline-flex items-center gap-1.5 min-h-[36px] text-xs font-medium text-[#0B2246] hover:text-[#00843D] transition-colors cursor-pointer whitespace-nowrap"
               >
                 <Maximize2 className="w-3.5 h-3.5" />
                 <span>Expand player</span>
@@ -241,7 +241,7 @@ export const DayPage: React.FC<DayPageProps> = ({
                 href={dayVideo.viewUrl}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="inline-flex items-center gap-1.5 min-h-[36px] text-xs font-medium text-[#F26513] hover:text-[#132645] transition-colors whitespace-nowrap"
+                className="inline-flex items-center gap-1.5 min-h-[36px] text-xs font-medium text-[#00843D] hover:text-[#0B2246] transition-colors whitespace-nowrap"
               >
                 <span>Open in Google Drive</span>
                 <ExternalLink className="w-3.5 h-3.5" />
@@ -250,7 +250,7 @@ export const DayPage: React.FC<DayPageProps> = ({
           </article>
         ) : (
           <div className="max-w-4xl py-3">
-            <p className="font-serif text-base font-medium text-[#132645]">
+            <p className="font-serif text-base font-medium text-[#0B2246]">
               Video not yet available
             </p>
             <p className="text-xs text-[#596578] mt-1">
@@ -264,7 +264,7 @@ export const DayPage: React.FC<DayPageProps> = ({
       <section className="max-w-[1200px] mx-auto px-4 sm:px-8 py-7 sm:py-9">
         <div className="bg-white border border-[#D9DFE7] p-5 sm:p-6 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
           <div>
-            <h2 className="font-serif text-lg font-medium text-[#132645]">
+            <h2 className="font-serif text-lg font-medium text-[#0B2246]">
               Programme Curriculum (18 Pages)
             </h2>
             <p className="text-xs text-[#596578] mt-0.5">
@@ -273,8 +273,8 @@ export const DayPage: React.FC<DayPageProps> = ({
           </div>
           <a
             href={CURRICULUM_PDF_URL}
-            download="GEN_SKILLRISE_Regional_Vocational_Training_Curriculum.pdf"
-            className="inline-flex items-center justify-center gap-2 px-4 py-2.5 bg-[#132645] text-white text-xs font-medium hover:bg-[#F26513] transition-colors whitespace-nowrap shrink-0"
+            download="Regional_Vocational_Training_Curriculum.pdf"
+            className="inline-flex items-center justify-center gap-2 px-4 py-2.5 bg-[#0B2246] text-white text-xs font-medium hover:bg-[#00843D] transition-colors whitespace-nowrap shrink-0"
           >
             <Download className="w-3.5 h-3.5" />
             <span>Download PDF</span>

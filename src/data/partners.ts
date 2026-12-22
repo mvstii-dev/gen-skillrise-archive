@@ -1,9 +1,8 @@
 export interface PartnerLogo {
-  id: 'genskillrise' | 'city-boy-movement' | 'ay' | 'apc';
+  id: 'city-boy-movement' | 'ay' | 'apc' | 'gen-skillrise';
   label: string;
-  src?: string; // Omit for BrandMark SVG organiser logo
+  src: string;
   alt: string;
-  isOrganiser?: boolean;
   /** Keep pure white blend for black-on-white logo JPEG */
   blendMultiply?: boolean;
   /** Background tint behind framed logo tile */
@@ -11,15 +10,15 @@ export interface PartnerLogo {
 }
 
 /**
- * Official organiser and supporting partner / sponsor logos supplied by the user.
- * Do not invent names, titles, or substitute AI-generated marks.
+ * Sponsor and supporting partner logos supplied by the user.
+ * Do not invent graphical logos or substitute AI-generated marks.
  */
 export const PARTNER_LOGOS: PartnerLogo[] = [
   {
-    id: 'genskillrise',
-    label: 'GEN SKILLRISE Vocational Hub',
-    alt: 'GEN SKILLRISE Vocational Hub logo',
-    isOrganiser: true,
+    id: 'apc',
+    label: 'APC',
+    src: '/assets/aistudio/3515584b-dc36-4c6f-99b1-a4aaeca7f06f_a33844e2.jpeg',
+    alt: 'APC logo',
     frameBgClass: 'bg-white',
   },
   {
@@ -38,10 +37,11 @@ export const PARTNER_LOGOS: PartnerLogo[] = [
     frameBgClass: 'bg-[#C4C4C4]/35',
   },
   {
-    id: 'apc',
-    label: 'APC',
-    src: '/assets/aistudio/3515584b-dc36-4c6f-99b1-a4aaeca7f06f_a33844e2.jpeg',
-    alt: 'APC logo',
+    id: 'gen-skillrise',
+    label: 'GEN SKILLRISE Vocational Hub',
+    src: '/assets/gen-skillrise-logo.png',
+    alt: 'GEN SKILLRISE Vocational Hub logo',
+    blendMultiply: true,
     frameBgClass: 'bg-white',
   },
 ];

@@ -84,7 +84,7 @@ export const StateMapAsset: React.FC<StateMapAssetProps> = ({
                 }}
                 aria-label={`Replace ${stateName} map`}
                 title={`Replace ${stateName} map`}
-                className="w-8 h-8 bg-white border border-[#D9DFE7] text-[#132645] flex items-center justify-center hover:bg-[#132645] hover:text-white transition-colors cursor-pointer"
+                className="w-8 h-8 bg-white border border-[#D9DFE7] text-[#0B2246] flex items-center justify-center hover:bg-[#0B2246] hover:text-white transition-colors cursor-pointer"
               >
                 <ImagePlus className="w-3.5 h-3.5" />
               </button>
@@ -97,7 +97,7 @@ export const StateMapAsset: React.FC<StateMapAssetProps> = ({
                   }}
                   aria-label={`Reset ${stateName} map`}
                   title="Reset map"
-                  className="w-8 h-8 bg-white border border-[#D9DFE7] text-[#132645] flex items-center justify-center hover:bg-red-700 hover:text-white transition-colors cursor-pointer"
+                  className="w-8 h-8 bg-white border border-[#D9DFE7] text-[#0B2246] flex items-center justify-center hover:bg-red-700 hover:text-white transition-colors cursor-pointer"
                 >
                   <RotateCcw className="w-3.5 h-3.5" />
                 </button>
@@ -107,8 +107,8 @@ export const StateMapAsset: React.FC<StateMapAssetProps> = ({
         </>
       ) : (
         <div className="w-full h-full border border-[#E7ECF2] flex flex-col items-center justify-center p-4 text-center bg-[#FAFAFB]">
-          <Map className="w-7 h-7 text-[#132645]/40 mb-2.5" strokeWidth={1.5} />
-          <p className="text-xs font-medium text-[#132645]">{stateName} Map</p>
+          <Map className="w-7 h-7 text-[#0B2246]/40 mb-2.5" strokeWidth={1.5} />
+          <p className="text-xs font-medium text-[#0B2246]">{stateName} Map</p>
           {isAdmin && showUploadHint && (
             <>
               <p className="text-[11px] text-[#596578] mt-1 max-w-[200px] leading-snug">
@@ -120,7 +120,7 @@ export const StateMapAsset: React.FC<StateMapAssetProps> = ({
                   e.stopPropagation();
                   inputRef.current?.click();
                 }}
-                className="mt-3.5 inline-flex items-center gap-1.5 px-3.5 py-1.5 bg-[#132645] text-white text-[11px] font-medium hover:bg-[#F26513] transition-colors cursor-pointer"
+                className="mt-3.5 inline-flex items-center gap-1.5 px-3.5 py-1.5 bg-[#0B2246] text-white text-[11px] font-medium hover:bg-[#00843D] transition-colors cursor-pointer"
               >
                 <ImagePlus className="w-3.5 h-3.5" />
                 <span>Upload Map</span>

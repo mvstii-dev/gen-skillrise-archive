@@ -62,12 +62,12 @@ export const DocumentaryPhotoGrid: React.FC<DocumentaryPhotoGridProps> = ({
             <button
               type="button"
               onClick={() => onInspect(lightboxCollection, photo)}
-              className={`block w-full overflow-hidden text-left cursor-pointer transition-colors focus-visible:outline-2 focus-visible:outline-[#F26513] focus-visible:outline-offset-2 ${
+              className={`block w-full overflow-hidden text-left cursor-pointer transition-colors focus-visible:outline-2 focus-visible:outline-[#00843D] focus-visible:outline-offset-2 ${
                 isLead ? 'aspect-[16/10] sm:aspect-[16/9]' : 'aspect-[4/3]'
               } ${
                 isDark
-                  ? 'bg-[#0C1A32] border border-white/12 group-hover:border-[#F26513]/75'
-                  : 'bg-[#132645] border border-[#D9DFE7] group-hover:border-[#132645]'
+                  ? 'bg-[#071936] border border-white/12 group-hover:border-[#00843D]/80'
+                  : 'bg-[#0B2246] border border-[#D9DFE7] group-hover:border-[#0B2246]'
               }`}
               aria-label={hasTitle ? `View photograph: ${photo.title}` : 'View photograph'}
             >
@@ -95,7 +95,7 @@ export const DocumentaryPhotoGrid: React.FC<DocumentaryPhotoGridProps> = ({
                   <p
                     className={`font-serif font-medium leading-snug ${
                       isLead ? 'text-base sm:text-lg' : 'text-[15px]'
-                    } ${isDark ? 'text-white/95' : 'text-[#132645]'}`}
+                    } ${isDark ? 'text-white/95' : 'text-[#0B2246]'}`}
                   >
                     {photo.title}
                   </p>

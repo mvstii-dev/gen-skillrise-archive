@@ -46,7 +46,7 @@ export const StateArchivePage: React.FC<StateArchivePageProps> = ({
   return (
     <main className="bg-[#F6F7F9]">
       {/* 1. Shared Photographic State Banner + Original State Map Silhouette */}
-      <section className="relative bg-[#0C1A32] text-white overflow-hidden">
+      <section className="relative bg-[#071936] text-white overflow-hidden">
         <div className="absolute inset-0">
           <ArchiveImage
             src={banner.src}
@@ -56,7 +56,7 @@ export const StateArchivePage: React.FC<StateArchivePageProps> = ({
           />
           <div
             aria-hidden="true"
-            className="absolute inset-0 bg-gradient-to-r from-[#0C1A32]/95 via-[#132645]/85 to-[#0C1A32]/75"
+            className="absolute inset-0 bg-gradient-to-r from-[#071936]/95 via-[#0B2246]/85 to-[#071936]/75"
           />
         </div>
 
@@ -78,7 +78,7 @@ export const StateArchivePage: React.FC<StateArchivePageProps> = ({
                     key={st.id}
                     onClick={() => onSwitchState(st.id)}
                     className={`px-3 py-1.5 text-xs font-medium transition-colors cursor-pointer whitespace-nowrap ${
-                      active ? 'bg-[#F26513] text-white' : 'text-white/80 hover:text-white'
+                      active ? 'bg-[#00843D] text-white' : 'text-white/80 hover:text-white'
                     }`}
                   >
                     {st.name.replace(' State', '')}
@@ -90,7 +90,7 @@ export const StateArchivePage: React.FC<StateArchivePageProps> = ({
 
           <div className="grid grid-cols-1 md:grid-cols-12 gap-8 items-center">
             <div className="md:col-span-7">
-              <p className="text-xs font-mono text-[#FF8F4C] tabular-nums">
+              <p className="text-xs font-mono text-[#F2C200] tabular-nums">
                 {archive.beneficiaries} beneficiaries · {archive.share} share
               </p>
               <h1 className="font-serif text-4xl sm:text-5xl font-medium leading-[1.08] mt-2">
@@ -134,11 +134,11 @@ export const StateArchivePage: React.FC<StateArchivePageProps> = ({
                 onClick={() => onOpenDay(day.day)}
                 className={`group text-left bg-white border transition-colors overflow-hidden flex flex-col cursor-pointer min-w-0 ${
                   day.isReserve
-                    ? 'border-[#F26513]/35 hover:border-[#F26513]'
-                    : 'border-[#D9DFE7] hover:border-[#132645]'
+                    ? 'border-[#00843D]/40 hover:border-[#00843D]'
+                    : 'border-[#D9DFE7] hover:border-[#0B2246]'
                 }`}
               >
-                <div className="relative aspect-[16/10] w-full overflow-hidden bg-[#132645]">
+                <div className="relative aspect-[16/10] w-full overflow-hidden bg-[#0B2246]">
                   <ArchiveImage
                     src={day.coverPhoto.src}
                     alt={day.title}
@@ -151,12 +151,12 @@ export const StateArchivePage: React.FC<StateArchivePageProps> = ({
                   <div className="min-w-0">
                     <p
                       className={`text-[11px] font-mono ${
-                        day.isReserve ? 'text-[#D9540B]' : 'text-[#596578]'
+                        day.isReserve ? 'text-[#006B31]' : 'text-[#596578]'
                       }`}
                     >
                       {day.statusLabel}
                     </p>
-                    <h2 className="font-serif text-lg sm:text-xl font-medium text-[#132645] leading-snug mt-1">
+                    <h2 className="font-serif text-lg sm:text-xl font-medium text-[#0B2246] leading-snug mt-1">
                       {day.label}
                     </h2>
                     <p className="text-xs text-[#596578] mt-1.5 leading-snug">{day.title}</p>
@@ -165,7 +165,7 @@ export const StateArchivePage: React.FC<StateArchivePageProps> = ({
                       {sharedCount > 0 ? ` · ${sharedCount} shared photos` : ''}
                     </p>
                   </div>
-                  <ArrowUpRight className="w-4 h-4 text-[#F26513] shrink-0 mt-1 transition-transform duration-200 group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
+                  <ArrowUpRight className="w-4 h-4 text-[#00843D] shrink-0 mt-1 transition-transform duration-200 group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
                 </div>
               </button>
             );
@@ -179,8 +179,8 @@ export const StateArchivePage: React.FC<StateArchivePageProps> = ({
           </p>
           <a
             href={CURRICULUM_PDF_URL}
-            download="GEN_SKILLRISE_Regional_Vocational_Training_Curriculum.pdf"
-            className="inline-flex items-center justify-center gap-2 px-4 py-2.5 bg-[#132645] text-white text-xs font-medium hover:bg-[#F26513] transition-colors whitespace-nowrap shrink-0"
+            download="Regional_Vocational_Training_Curriculum.pdf"
+            className="inline-flex items-center justify-center gap-2 px-4 py-2.5 bg-[#0B2246] text-white text-xs font-medium hover:bg-[#00843D] transition-colors whitespace-nowrap shrink-0"
           >
             <Download className="w-3.5 h-3.5" />
             <span>Download Curriculum PDF</span>
@@ -193,8 +193,8 @@ export const StateArchivePage: React.FC<StateArchivePageProps> = ({
         <div className="max-w-[1200px] mx-auto px-4 sm:px-8 py-10 sm:py-14">
           <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-3 pb-4 border-b border-[#D9DFE7] mb-6">
             <div>
-              <span className="block w-10 h-0.5 bg-[#F26513] mb-2.5" aria-hidden="true" />
-              <h2 className="font-serif text-2xl sm:text-3xl font-medium text-[#132645]">
+              <span className="block w-10 h-0.5 bg-[#00843D] mb-2.5" aria-hidden="true" />
+              <h2 className="font-serif text-2xl sm:text-3xl font-medium text-[#0B2246]">
                 Shared Regional Programme Photographs
               </h2>
               <p className="text-xs sm:text-sm text-[#596578] mt-1">
@@ -205,7 +205,7 @@ export const StateArchivePage: React.FC<StateArchivePageProps> = ({
             <button
               type="button"
               onClick={() => setShowAllPhotos((v) => !v)}
-              className="text-xs sm:text-sm font-medium text-[#F26513] hover:text-[#132645] transition-colors whitespace-nowrap shrink-0 cursor-pointer self-start sm:self-auto"
+              className="text-xs sm:text-sm font-medium text-[#00843D] hover:text-[#0B2246] transition-colors whitespace-nowrap shrink-0 cursor-pointer self-start sm:self-auto"
             >
               {showAllPhotos
                 ? 'Show fewer'

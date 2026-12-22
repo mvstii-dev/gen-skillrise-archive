@@ -2,13 +2,13 @@ export const CURRICULUM_PDF_URL =
   '/assets/aistudio/Gen_Skillrise_Regional_Vocational_Training_Curriculum_c66eca66.pdf';
 
 export const OFFICIAL_PROGRAMME = {
-  organisation: 'GEN SKILLRISE VOCATIONAL HUB',
+  organisation: 'Ahmad Yari Grassroot Industrialization Programme – Sokoto Chapter',
   tagline: 'Skill Today, Opportunite Tomorrow',
   shortTagline: 'ONE-WEEK TRAINING CURRICULUM',
-  title: 'Regional Vocational Skills Development',
+  title: 'Regional Vocational Skills Development Programme',
   subtitle:
     'Practical production, demonstration and assessment for 500 beneficiaries in Sokoto, Kebbi and Zamfara States',
-  motto: 'PRACTICAL FIRST. SKILLS FOR LIVELIHOODS.',
+  motto: 'Sponsored by Ahmad Yari through the Ahmad Yari Grassroot Mobilization Movement.',
   trainingPeriod: 'Monday 7 December to Sunday 13 December 2026',
   coreDates: 'Monday 7 December to Friday 11 December 2026',
   reserveDates: 'Saturday 12 and Sunday 13 December 2026',

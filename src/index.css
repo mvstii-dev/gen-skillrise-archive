@@ -1,18 +1,23 @@
 @import "tailwindcss";
 
 @theme {
-  /* GEN SKILLRISE Official PDF Palette: Deep Navy, Bright Orange, Crisp White & Charcoal */
-  --color-navy-950: #0C1A32;
-  --color-navy-900: #132645;
-  --color-navy-800: #1C355E;
-  --color-navy-700: #274678;
+  /* Official Programme Banner Palette: Deep Navy, Institutional Green, Warm Gold & White */
+  --color-navy-950: #071936;
+  --color-navy-900: #0B2246;
+  --color-navy-800: #142D54;
+  --color-navy-700: #1F4072;
   --color-navy-100: #E6EBF2;
   --color-navy-50: #F3F5F8;
 
-  --color-orange-brand: #F26513;
-  --color-orange-bright: #FF7828;
-  --color-orange-hover: #D9540B;
-  --color-orange-tint: #FFF3EB;
+  --color-brand-green: #00843D;
+  --color-brand-green-dark: #006B31;
+  --color-brand-gold: #F2C200;
+  --color-brand-gold-dark: #B58900;
+
+  --color-orange-brand: #00843D;
+  --color-orange-bright: #0FA050;
+  --color-orange-hover: #006B31;
+  --color-orange-tint: #EDF7F1;
 
   --color-charcoal-950: #141921;
   --color-charcoal-900: #1E242E;
@@ -66,11 +71,11 @@
   float: left;
   margin-right: 0.65rem;
   margin-top: 0.25rem;
-  color: #132645;
+  color: #0B2246;
 }
 
 :focus-visible {
-  outline: 2px solid #F26513;
+  outline: 2px solid #00843D;
   outline-offset: 2px;
 }
 

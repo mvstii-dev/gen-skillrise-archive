@@ -23,13 +23,13 @@ export const ArchiveImage: React.FC<ArchiveImageProps> = ({
   if (failed || !src) {
     return (
       <div
-        className={`flex flex-col items-center justify-center bg-gradient-to-br from-[#0C1A32] via-[#132645] to-[#1C355E] text-white/90 p-6 text-center ${
+        className={`flex flex-col items-center justify-center bg-gradient-to-br from-[#071936] via-[#0B2246] to-[#142D54] text-white/90 p-6 text-center ${
           aspectClass || ''
         } ${className}`}
         role="img"
         aria-label={alt}
       >
-        <Landmark className="w-8 h-8 mb-2 text-[#F26513]" strokeWidth={1.5} />
+        <Landmark className="w-8 h-8 mb-2 text-[#F2C200]" strokeWidth={1.5} />
         <p className="font-serif text-sm tracking-wide max-w-xs">{fallbackLabel || alt}</p>
       </div>
     );

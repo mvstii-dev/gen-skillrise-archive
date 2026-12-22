@@ -1,5 +1,5 @@
 export interface PartnerLogo {
-  id: 'city-boy-movement' | 'ay' | 'apc' | 'gen-skillrise';
+  id: 'city-boy-movement' | 'ay' | 'apc' | 'gen-skillrise' | 'outliers-mini-factories';
   label: string;
   src: string;
   alt: string;
@@ -35,6 +35,13 @@ export const PARTNER_LOGOS: PartnerLogo[] = [
     src: '/assets/aistudio/c61d8080-2ba0-4983-b31b-418a5cda4231_183a3f02.jpeg',
     alt: 'AY logo',
     frameBgClass: 'bg-[#C4C4C4]/35',
+  },
+  {
+    id: 'outliers-mini-factories',
+    label: 'Outliers Institute – Mini Factories',
+    src: '/assets/outliers-mini-factories-logo.png',
+    alt: 'Outliers Institute Mini Factories logo',
+    frameBgClass: 'bg-black',
   },
   {
     id: 'gen-skillrise',

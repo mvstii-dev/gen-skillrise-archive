@@ -58,11 +58,11 @@ export const PartnersStrip: React.FC<PartnersStripProps> = ({ variant, heading }
             {SPONSOR_IDENTITY.sponsorshipStatement}
           </p>
 
-          <div className="grid grid-cols-2 lg:grid-cols-4 gap-4 sm:gap-6 max-w-5xl mx-auto">
+          <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-4 sm:gap-5 max-w-[1120px] mx-auto">
             {PARTNER_LOGOS.map((logo) => (
               <div
                 key={logo.id}
-                className="bg-white border border-[#E7ECF2] px-5 py-7 sm:py-8 flex flex-col items-center justify-center gap-3 min-h-[144px]"
+                className="bg-white border border-[#E7ECF2] px-4 py-6 sm:py-7 flex flex-col items-center justify-center gap-3 min-h-[144px]"
               >
                 <div className="flex-1 flex items-center justify-center w-full">
                   <LogoVisual logo={logo} size="showcase" />

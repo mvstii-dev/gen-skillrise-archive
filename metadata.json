@@ -1,0 +1,6 @@
+{
+  "name": "Programme Documentation Archive",
+  "description": "An editorial and institutional digital archive documenting a seven-day initiative conducted across Sokoto, Kebbi, and Zamfara States in Northwest Nigeria.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
